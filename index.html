@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Demo Messaging App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top navigation (noise) -->
+  <nav class="top-nav">
+    <span>Home</span>
+    <span>Explore</span>
+    <span>Pricing</span>
+    <span>Profile</span>
+  </nav>
+
+  <div class="container">
+
+    <!-- Sidebar with users -->
+    <aside class="sidebar">
+      <h3>Chats</h3>
+
+      <!-- USERS generated dynamically -->
+      <div id="usersList"></div>
+      
+      <!-- Pagination -->
+      <div class="pagination" id="pagination"></div>
+
+      <!-- Noise -->
+      <div class="ad-card">🔥 Upgrade to Premium</div>
+      <div class="ad-card">📢 New features released</div>
+      
+     
+
+    </aside>
+
+    <!-- Chat panel -->
+    <main class="chat-panel hidden">
+
+      <div class="chat-header">
+        <span id="chat-with">Select a user</span>
+      </div>
+
+      <div class="messages" id="messages"></div>
+
+      <div class="chat-input">
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="Type a message..."
+        />
+        <button id="sendBtn">Send</button>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
